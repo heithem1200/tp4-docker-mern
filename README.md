@@ -211,3 +211,17 @@ docker push heithem1200/mern-client:1.0
 
 ![Push sur Docker Hub](docs/screenshots/10-docker-push.png)
 ![Images sur Docker Hub](docs/screenshots/11-dockerhub.png)
+
+### 8. Dépôt GitHub
+
+```bash
+git remote rename origin upstream
+git remote add origin https://github.com/heithem1200/tp4-docker-mern.git
+git rm -r --cached Server/node_modules
+git add .
+git commit -m "TP4 : conteneurisation MERN avec Docker et Docker Compose"
+git push -u origin main
+```
+
+![git push](docs/screenshots/12-git-push.png)
+![Dépôt GitHub](docs/screenshots/13-github.png)
